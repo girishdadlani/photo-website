@@ -1,0 +1,10 @@
+"STRICT REQUIREMENT: Do NOT use Node, Express, React, or Vite. Build this using ONLY a simple static index.html and a simple style.css file. Keep it basic."
+
+Please build a single-page static website for a photographer using HTML and CSS. I want a clean, minimalist design with a professional, high-contrast dark theme. 
+
+Include exactly three sections:
+1. Hero Section: A bold header introduction.
+2. Services Section: Clear columns or cards showing these services: Photography, Video, Editing, and Albums.
+3. Contact Section: A simple, functional-looking contact form.
+
+Please create the files and write the code for me.
